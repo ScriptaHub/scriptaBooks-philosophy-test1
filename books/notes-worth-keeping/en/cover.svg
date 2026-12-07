@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800" role="img" aria-labelledby="cover-title cover-desc">
+<title id="cover-title">Notes Worth Keeping</title>
+<desc id="cover-desc">Cover for a practical guide to keeping a daily notebook that stays useful, showing a ruled notebook page and a pen on warm paper.</desc>
+<rect width="1200" height="1800" fill="#f1e9dc"/>
+<rect x="44" y="44" width="1112" height="1712" fill="none" stroke="#cbbca6" stroke-width="2"/>
+<text x="110" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="8" fill="#8a7761">A PRACTICAL GUIDE</text>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1f2b31">
+<text x="106" y="360" font-size="178" letter-spacing="-3">Notes</text>
+<text x="106" y="530" font-size="178" letter-spacing="-3">Worth</text>
+<text x="106" y="700" font-size="178" letter-spacing="-3">Keeping</text>
+</g>
+<text x="110" y="782" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#5f5346">A short guide to a daily notebook</text>
+<text x="110" y="836" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#5f5346">that stays useful</text>
+<g transform="rotate(-3 600 1240)">
+<rect x="212" y="936" width="776" height="560" rx="14" fill="#fffdf7" stroke="#d6c7b2" stroke-width="3"/>
+<text x="268" y="1012" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#8a7761">Tuesday, 14 April</text>
+<line x1="330" y1="1046" x2="330" y2="1448" stroke="#a4563d" stroke-width="3" opacity="0.65"/>
+<g stroke="#e3d8c6" stroke-width="3">
+<line x1="268" y1="1066" x2="930" y2="1066"/>
+<line x1="268" y1="1130" x2="930" y2="1130"/>
+<line x1="268" y1="1194" x2="930" y2="1194"/>
+<line x1="268" y1="1258" x2="930" y2="1258"/>
+<line x1="268" y1="1322" x2="930" y2="1322"/>
+<line x1="268" y1="1386" x2="930" y2="1386"/>
+</g>
+<g fill="#2b3a41">
+<rect x="364" y="1078" width="470" height="14" rx="7"/>
+<rect x="364" y="1142" width="380" height="14" rx="7"/>
+<rect x="364" y="1206" width="512" height="14" rx="7"/>
+<rect x="364" y="1270" width="296" height="14" rx="7"/>
+</g>
+<rect x="356" y="1330" width="424" height="18" rx="9" fill="#a4563d" opacity="0.55"/>
+<g fill="none" stroke="#4a5a60" stroke-width="4">
+<rect x="364" y="1398" width="26" height="26" rx="4"/>
+<rect x="414" y="1398" width="26" height="26" rx="4"/>
+</g>
+<rect x="454" y="1406" width="250" height="10" rx="5" fill="#8e8578"/>
+</g>
+<g transform="rotate(24 905 1310)">
+<rect x="893" y="1050" width="30" height="430" rx="14" fill="#2b3a41"/>
+<rect x="893" y="1446" width="30" height="46" rx="12" fill="#a4563d"/>
+<rect x="896" y="1068" width="6" height="360" rx="3" fill="#4d5f66" opacity="0.6"/>
+</g>
+<line x1="110" y1="1590" x2="1090" y2="1590" stroke="#cbbca6" stroke-width="2"/>
+<text x="110" y="1652" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#6f6255">One notebook. Most days. A short weekly return.</text>
+<text x="110" y="1710" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6" fill="#8a7761">SCRIPTAHUB</text>
+<g fill="#a4563d">
+<circle cx="1052" cy="1697" r="7"/>
+<circle cx="1082" cy="1697" r="7" opacity="0.6"/>
+<circle cx="1112" cy="1697" r="7" opacity="0.3"/>
+</g>
+</svg>

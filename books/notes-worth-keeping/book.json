@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 2,
+  "id": "bk-54e674e149ad437c9b98f73f3037bef4",
+  "contentDirectory": "books/notes-worth-keeping",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bk-54e674e149ad437c9b98f73f3037bef4",
+    "sourceId": "Notes_Worth_Keeping",
+    "sourceAliases": [
+      "Notes_Worth_Keeping"
+    ],
+    "route": [
+      "notes",
+      "worth",
+      "keeping"
+    ],
+    "category": "Society",
+    "group": "society",
+    "title": {
+      "en": "Notes Worth Keeping"
+    },
+    "subtitle": {
+      "en": "A short guide to a daily notebook that stays useful"
+    },
+    "shortDescription": {
+      "en": "Notes Worth Keeping is a compact practical guide to keeping a daily notebook that remains useful over time. Its brief chapters move from the reasons for writing something down, through capture and the shape of an ordinary page, to a weekly return to the notes, the recording of decisions, the finishing of work and the interruptions that unsettle any habit. The book frames an abandoned notebook as a problem of fit rather than of discipline, and it weighs paper against screen as a question of texture and friction instead of loyalty. Recurring questions ask how much a note can leave out and still be understood later, and how much structure a page needs before it turns into a rulebook. Consistency, the book suggests, matters more than an ideal review, and the practice is treated as something that can be resumed after a lapse rather than perfected. Toward the end it turns from the decisions a notebook records to the distance between intention and finished work, and closes with a compressed restatement of the practice rather than a larger system."
+    },
+    "aboutBook": {
+      "en": [
+        "A short, practical guide to a daily notebook that stays useful.",
+        "Most notebooks do not fail loudly. They are abandoned because the arrangement asks for more time, neatness, or commitment than an ordinary day can spare. The mind is good at noticing and bad at storing, so a thought without a home is held in attention rather than used. A guide can take that problem seriously without becoming a long system: the test of a daily notebook is that it remains useful over time.",
+        "What would a notebook look like if it fit an ordinary day rather than demanding a system? What makes it a working tool instead of a guilt-inducing archive? How short can a note be and still make sense weeks later? And how can a weekly review stay light enough to survive a busy month? These are practical questions, and the book treats them as such.",
+        "The book proposes a small arrangement: one notebook, most days, asking very little of each entry. No particular notebook, app, or handwriting is required, only a place for thoughts and a short weekly appointment. Capture is treated as a small act of compression, written for a future reader who is also you. A page does not need a format to be useful; the question is how little structure it needs. And notes become useful only when they are read again, because a notebook merely written in is a storage box.",
+        "This is for readers whose notebooks stalled because the page demanded too much upkeep, and for anyone who fears that a lapse turns the notebook into a record of failure. It asks for a compact, repeatable practice rather than a system, and it assumes no special talent for organization.",
+        "A decision is a special kind of note, one that records a choice and the reason behind it. The gap between deciding and finishing is usually a missing next step, and the book follows that gap through projects, commitments, and the ordinary week. What remains is the part each reader has to discover: which small change makes the practice hold.",
+        "The book does not promise a flawless system. It offers a way to keep thinking on the page, to make choices you can revisit, and to carry work to an end, one ordinary day at a time."
+      ]
+    },
+    "keywordIds": [
+      "term:97b2a746c591b1fa6d3b",
+      "term:e3cef1ed3a624a964af9",
+      "term:3bbcc7a2cc501118ebec",
+      "term:feec17488876e224c64f",
+      "term:57aa45984f6140b84f62",
+      "term:1ac2bda18d4b6d089d2b",
+      "term:34640af9b89e8395bb64",
+      "term:97ea3128ddc920e2b5d4",
+      "term:7e21d648bdb973858068",
+      "term:ca0270834a8454374e38",
+      "term:3ed4740bc3b528ea2e20",
+      "term:b2ff1186cd183a856b40",
+      "term:492a5f73d0345b710526",
+      "term:03b0fd594989b0da4797",
+      "term:2d5b58548bc614ee9b6e",
+      "term:1a1142c6db81e38321ec",
+      "term:01f7e7e98c1f78204bc3",
+      "term:2d6a721b2e001c18d6af",
+      "term:04ddf325b926fd7c513a",
+      "term:878b26e80220993673bc"
+    ],
+    "keywords": {
+      "en": [
+        "daily notebook",
+        "note-taking habit",
+        "working memory",
+        "handwritten notes",
+        "digital notes",
+        "brief note capture",
+        "note context",
+        "daily page",
+        "weekly review",
+        "keep-do-drop marking",
+        "one-page summary",
+        "decision note",
+        "reversible decision",
+        "decision log",
+        "next action",
+        "project page",
+        "definition of done",
+        "habit recovery",
+        "notebook privacy",
+        "weekly commitments"
+      ],
+      "fr": [
+        "daily notebook",
+        "note-taking habit",
+        "working memory",
+        "handwritten notes",
+        "digital notes",
+        "brief note capture",
+        "note context",
+        "daily page",
+        "weekly review",
+        "keep-do-drop marking",
+        "one-page summary",
+        "decision note",
+        "reversible decision",
+        "decision log",
+        "next action",
+        "project page",
+        "definition of done",
+        "habit recovery",
+        "notebook privacy",
+        "weekly commitments"
+      ],
+      "de": [
+        "daily notebook",
+        "note-taking habit",
+        "working memory",
+        "handwritten notes",
+        "digital notes",
+        "brief note capture",
+        "note context",
+        "daily page",
+        "weekly review",
+        "keep-do-drop marking",
+        "one-page summary",
+        "decision note",
+        "reversible decision",
+        "decision log",
+        "next action",
+        "project page",
+        "definition of done",
+        "habit recovery",
+        "notebook privacy",
+        "weekly commitments"
+      ],
+      "es": [
+        "daily notebook",
+        "note-taking habit",
+        "working memory",
+        "handwritten notes",
+        "digital notes",
+        "brief note capture",
+        "note context",
+        "daily page",
+        "weekly review",
+        "keep-do-drop marking",
+        "one-page summary",
+        "decision note",
+        "reversible decision",
+        "decision log",
+        "next action",
+        "project page",
+        "definition of done",
+        "habit recovery",
+        "notebook privacy",
+        "weekly commitments"
+      ],
+      "pt": [
+        "daily notebook",
+        "note-taking habit",
+        "working memory",
+        "handwritten notes",
+        "digital notes",
+        "brief note capture",
+        "note context",
+        "daily page",
+        "weekly review",
+        "keep-do-drop marking",
+        "one-page summary",
+        "decision note",
+        "reversible decision",
+        "decision log",
+        "next action",
+        "project page",
+        "definition of done",
+        "habit recovery",
+        "notebook privacy",
+        "weekly commitments"
+      ],
+      "it": [
+        "daily notebook",
+        "note-taking habit",
+        "working memory",
+        "handwritten notes",
+        "digital notes",
+        "brief note capture",
+        "note context",
+        "daily page",
+        "weekly review",
+        "keep-do-drop marking",
+        "one-page summary",
+        "decision note",
+        "reversible decision",
+        "decision log",
+        "next action",
+        "project page",
+        "definition of done",
+        "habit recovery",
+        "notebook privacy",
+        "weekly commitments"
+      ],
+      "ro": [
+        "daily notebook",
+        "note-taking habit",
+        "working memory",
+        "handwritten notes",
+        "digital notes",
+        "brief note capture",
+        "note context",
+        "daily page",
+        "weekly review",
+        "keep-do-drop marking",
+        "one-page summary",
+        "decision note",
+        "reversible decision",
+        "decision log",
+        "next action",
+        "project page",
+        "definition of done",
+        "habit recovery",
+        "notebook privacy",
+        "weekly commitments"
+      ],
+      "pl": [
+        "daily notebook",
+        "note-taking habit",
+        "working memory",
+        "handwritten notes",
+        "digital notes",
+        "brief note capture",
+        "note context",
+        "daily page",
+        "weekly review",
+        "keep-do-drop marking",
+        "one-page summary",
+        "decision note",
+        "reversible decision",
+        "decision log",
+        "next action",
+        "project page",
+        "definition of done",
+        "habit recovery",
+        "notebook privacy",
+        "weekly commitments"
+      ]
+    },
+    "coverUrl": {
+      "en": "en/cover.svg"
+    },
+    "thumbnailUrl": {
+      "en": "en/cover.svg"
+    },
+    "editions": {
+      "en": {
+        "book": "en/book.html",
+        "fullContent": "en/full_content.html",
+        "shortContent": "en/comprehensive-summary.html",
+        "pdf": "en/book.pdf"
+      }
+    },
+    "availableLanguages": [
+      "English"
+    ],
+    "publicationStatus": "published",
+    "currentEdition": "edition-1",
+    "pendingEdition": null,
+    "publicationLabel": {},
+    "contributions": []
+  },
+  "history": {
+    "schemaVersion": 1,
+    "bookId": "bk-54e674e149ad437c9b98f73f3037bef4",
+    "currentEdition": "edition-1",
+    "editions": [
+      {
+        "id": "edition-1",
+        "number": 1,
+        "publishedAt": "2026-12-02",
+        "readers": {
+          "en": {
+            "fullContent": "en/full_content.html",
+            "shortContent": "en/comprehensive-summary.html"
+          }
+        },
+        "pdf": {
+          "en": "en/book.pdf"
+        },
+        "covers": {
+          "en": "en/cover.svg"
+        },
+        "contributors": []
+      }
+    ]
+  },
+  "resources": {
+    "en/book.pdf": "books/notes-worth-keeping/en/book.pdf",
+    "en/comprehensive-summary.html": "books/notes-worth-keeping/en/comprehensive-summary.html",
+    "en/cover.svg": "books/notes-worth-keeping/en/cover.svg",
+    "en/full_content.html": "books/notes-worth-keeping/en/full.html"
+  },
+  "resourceChecksums": {
+    "books/notes-worth-keeping/en/book.pdf": "bf68180140af600cd9dd67ef5985774f5079a7854d970946b118b8dc4b89bdea",
+    "books/notes-worth-keeping/en/comprehensive-summary.html": "f9cf2d72a34be0eeec5754e1e994a89b7b8b12a1b7b39a85f58c6115b2db9e50",
+    "books/notes-worth-keeping/en/cover.svg": "b70e3c78adc3293e9f35ca52945ba82c6415e8598193b5249be5e04318fa363d",
+    "books/notes-worth-keeping/en/full.html": "0ec559a0bc07f68706e4018f432ad37c59758fbac5e428b07f21be7371952c39"
+  },
+  "provenance": {
+    "repository": "https://github.com/Axiologic/scriptaBooks-legacy",
+    "commit": "d1c269373c56f1363ce7fada4c65cc57aa305322",
+    "originalSha256": {
+      "en/book.pdf": "bf68180140af600cd9dd67ef5985774f5079a7854d970946b118b8dc4b89bdea",
+      "en/comprehensive-summary.html": "f9cf2d72a34be0eeec5754e1e994a89b7b8b12a1b7b39a85f58c6115b2db9e50",
+      "en/cover.svg": "b70e3c78adc3293e9f35ca52945ba82c6415e8598193b5249be5e04318fa363d",
+      "en/full_content.html": "0ec559a0bc07f68706e4018f432ad37c59758fbac5e428b07f21be7371952c39"
+    }
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 2,
+  "id": "bk-ac87787566544b0b8e954e42da81b55f",
+  "contentDirectory": "books/insula-pierduta",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bk-ac87787566544b0b8e954e42da81b55f",
+    "sourceId": "Insula_Pierduta",
+    "sourceAliases": [
+      "Insula_Pierduta"
+    ],
+    "route": [
+      "insula",
+      "pierduta"
+    ],
+    "category": "Literature",
+    "group": "fiction",
+    "title": {
+      "en": "INSULA PIERDUTĂ"
+    },
+    "subtitle": {
+      "en": "A novel of adventure and mystery"
+    },
+    "shortDescription": {
+      "en": "A hand-drawn chart hidden in a family archive points to an island that no official map acknowledges. Daniel, a young museum conservator in Constanța, makes his late grandfather's private log the basis of a sea expedition with three friends, each of whom brings a practical skill and a private reason to trust the chart. From São Miguel they sail a twelve-metre sloop into open Atlantic water, where a disabled boat turns the crossing into a test of competence and nerve and seamanship contends with the pull of a chart no official map confirms. At the centre of the journey is an island said to hold terraces, a stair and cut stone still in working order, and with them the question of who built and maintained such places and where the people who cut them went. Around the find gather the book's recurring tensions: what can be carried away and what must be left in place, and how patient observation and conservation turn a fragile record into evidence that later readers can trust."
+    },
+    "aboutBook": {
+      "en": [
+        "A museum conservator, an inherited chart and an island absent from every modern map: a novel about evidence, friendship and the cost of proving a family story.",
+        "Daniel Aldea spends his days caring for other people's objects in a Constanța museum and his evenings avoiding his family's silences. After his grandfather dies, he finds a hand-drawn chart sewn into a private navigation log, marking an island where modern maps show nothing.",
+        "The chart is either a sailor's evidence or the memory of a bad storm. Acting on it means a loan, a borrowed sloop and open ocean; leaving it means his grandfather's last voyage has no ending Daniel can name.",
+        "Then a deepening weather system forces a choice between running south and heaving to. The crew runs, the sea arrives as a wall at dusk, and the plan stops being a plan.",
+        "The log is a working record, not a memoir: soundings, a coastline, a scale of miles. Did Radu make landfall, or write down a memory worn smooth by wanting it true?",
+        "The storm makes the question concrete. With the mast down and the engine dead, four people can drift toward the Azores shipping lane and an ordinary rescue, or continue west on an unconfirmed chart.",
+        "Four friends bring medicine, marine engineering, photography and conservation. They sail with a weather window, a liferaft and a rule that anyone may call the trip off.",
+        "Ashore, the island looks less like a ruin than a place still in use: terraces faced with fitted basalt, a stair cut into rock with a drain channel, a spring that still runs. Someone thought it worth keeping.",
+        "Readers of archaeological mystery and quiet survival fiction will recognise this crew: people who trust method more than instinct, and who learn that method has limits. The tension lives in measuring, photographing and arguing about what counts as proof.",
+        "Andrei wants to leave early. The others have only begun to read the island, and nobody treats the disagreement as small.",
+        "Two days later, with no ship in sight, the crew can only hold course, keep watch and write everything down. The light at the entrance shifts from white to dirty orange.",
+        "What the island asks of them now is what they are willing to risk to answer it."
+      ]
+    },
+    "keywordIds": [
+      "term:08422b16180d7c9c579a",
+      "term:f5d5465f4fe97f2bc6a2",
+      "term:d480f6774c1571d69511",
+      "term:505b60cdf086483c7787",
+      "term:42a2a765243850ba8202",
+      "term:e42e4b4731b49c692ed6",
+      "term:7e658f818ca6713790b2",
+      "term:ed82e79b1df27dee2cf1",
+      "term:104e12b4f2102967cceb",
+      "term:d00ddac74094b0c7b7bf",
+      "term:13644008b2d09943547b",
+      "term:4b529ac375b4217be17f",
+      "term:4492aabd733f37cb76fc",
+      "term:3f81dd177a70b2d96f27",
+      "term:ec38ae5ce57a9e44b60e",
+      "term:fbc7277ad792ac3b3a08",
+      "term:0622df5a7056d96b9ac1",
+      "term:62659bd2739c574eae9c",
+      "term:23c2c6555aafb2ff62ee",
+      "term:75a926f72c3cd096f281"
+    ],
+    "keywords": {
+      "en": [
+        "lost island",
+        "nautical chart",
+        "maritime expedition",
+        "volcanic island",
+        "shipwreck",
+        "survival at sea",
+        "lost civilization",
+        "archaeology",
+        "unknown script",
+        "decipherment",
+        "warning message",
+        "friendship",
+        "courage",
+        "grandfather's legacy",
+        "museum conservation",
+        "sea-level change",
+        "terraced farming",
+        "celestial navigation",
+        "volcanic eruption",
+        "scientific verification"
+      ],
+      "fr": [
+        "lost island",
+        "nautical chart",
+        "maritime expedition",
+        "volcanic island",
+        "shipwreck",
+        "survival at sea",
+        "lost civilization",
+        "archaeology",
+        "unknown script",
+        "decipherment",
+        "warning message",
+        "amitié",
+        "courage",
+        "grandfather's legacy",
+        "museum conservation",
+        "sea-level change",
+        "terraced farming",
+        "celestial navigation",
+        "volcanic eruption",
+        "scientific verification"
+      ],
+      "de": [
+        "lost island",
+        "nautical chart",
+        "maritime expedition",
+        "volcanic island",
+        "shipwreck",
+        "survival at sea",
+        "lost civilization",
+        "archaeology",
+        "unknown script",
+        "decipherment",
+        "warning message",
+        "Freundschaft",
+        "courage",
+        "grandfather's legacy",
+        "museum conservation",
+        "sea-level change",
+        "terraced farming",
+        "celestial navigation",
+        "volcanic eruption",
+        "scientific verification"
+      ],
+      "es": [
+        "lost island",
+        "nautical chart",
+        "maritime expedition",
+        "volcanic island",
+        "shipwreck",
+        "survival at sea",
+        "lost civilization",
+        "archaeology",
+        "unknown script",
+        "decipherment",
+        "warning message",
+        "amistad",
+        "courage",
+        "grandfather's legacy",
+        "museum conservation",
+        "sea-level change",
+        "terraced farming",
+        "celestial navigation",
+        "volcanic eruption",
+        "scientific verification"
+      ],
+      "pt": [
+        "lost island",
+        "nautical chart",
+        "maritime expedition",
+        "volcanic island",
+        "shipwreck",
+        "survival at sea",
+        "lost civilization",
+        "archaeology",
+        "unknown script",
+        "decipherment",
+        "warning message",
+        "Amizade",
+        "courage",
+        "grandfather's legacy",
+        "museum conservation",
+        "sea-level change",
+        "terraced farming",
+        "celestial navigation",
+        "volcanic eruption",
+        "scientific verification"
+      ],
+      "it": [
+        "lost island",
+        "nautical chart",
+        "maritime expedition",
+        "volcanic island",
+        "shipwreck",
+        "survival at sea",
+        "lost civilization",
+        "archaeology",
+        "unknown script",
+        "decipherment",
+        "warning message",
+        "amicizia",
+        "courage",
+        "grandfather's legacy",
+        "museum conservation",
+        "sea-level change",
+        "terraced farming",
+        "celestial navigation",
+        "volcanic eruption",
+        "scientific verification"
+      ],
+      "ro": [
+        "lost island",
+        "nautical chart",
+        "maritime expedition",
+        "volcanic island",
+        "shipwreck",
+        "survival at sea",
+        "lost civilization",
+        "archaeology",
+        "unknown script",
+        "decipherment",
+        "warning message",
+        "prietenie",
+        "courage",
+        "grandfather's legacy",
+        "museum conservation",
+        "sea-level change",
+        "terraced farming",
+        "celestial navigation",
+        "volcanic eruption",
+        "scientific verification"
+      ],
+      "pl": [
+        "lost island",
+        "nautical chart",
+        "maritime expedition",
+        "volcanic island",
+        "shipwreck",
+        "survival at sea",
+        "lost civilization",
+        "archaeology",
+        "unknown script",
+        "decipherment",
+        "warning message",
+        "Przyjaźń",
+        "courage",
+        "grandfather's legacy",
+        "museum conservation",
+        "sea-level change",
+        "terraced farming",
+        "celestial navigation",
+        "volcanic eruption",
+        "scientific verification"
+      ]
+    },
+    "coverUrl": {
+      "en": "en/cover.svg"
+    },
+    "thumbnailUrl": {
+      "en": "en/cover.svg"
+    },
+    "editions": {
+      "en": {
+        "fullContent": "en/full_content.html",
+        "shortContent": "en/comprehensive-summary.html",
+        "cover": "en/cover.svg",
+        "thumbnail": "en/cover.svg",
+        "book": "en/book.html",
+        "pdf": "en/book.pdf"
+      }
+    },
+    "availableLanguages": [
+      "English"
+    ],
+    "publicationStatus": "published",
+    "currentEdition": "edition-1",
+    "pendingEdition": null,
+    "publicationLabel": {},
+    "contributions": []
+  },
+  "history": {
+    "schemaVersion": 1,
+    "bookId": "bk-ac87787566544b0b8e954e42da81b55f",
+    "currentEdition": "edition-1",
+    "editions": [
+      {
+        "id": "edition-1",
+        "number": 1,
+        "label": {
+          "en": "Edition 1"
+        },
+        "publishedAt": "2026-12-03",
+        "changes": {
+          "en": "First English edition authored as HTML from the supplied book proposal. No manuscript was supplied and no translation was requested."
+        },
+        "source": {
+          "kind": "generated-html",
+          "filename": "en/full_content.html",
+          "version": 1,
+          "sha256": "3b348e5a08dc6804d98a47642e7ed051557f2d7206742c7508a69bfbf77f3e63"
+        },
+        "readers": {
+          "en": {
+            "fullContent": "en/full_content.html",
+            "shortContent": "en/comprehensive-summary.html"
+          }
+        },
+        "pdf": {
+          "en": "en/book.pdf"
+        },
+        "covers": {
+          "en": "en/cover.svg"
+        },
+        "contributors": []
+      }
+    ]
+  },
+  "resources": {
+    "en/book.pdf": "books/insula-pierduta/en/book.pdf",
+    "en/comprehensive-summary.html": "books/insula-pierduta/en/comprehensive-summary.html",
+    "en/cover.svg": "books/insula-pierduta/en/cover.svg",
+    "en/full_content.html": "books/insula-pierduta/en/full.html"
+  },
+  "resourceChecksums": {
+    "books/insula-pierduta/en/book.pdf": "386ee72c0d4aaf5c6a09e1cbe49b401d65d64657eeb7fd79b0ee77894c060f2b",
+    "books/insula-pierduta/en/comprehensive-summary.html": "278ca9e80e7678d9dce2949bcdc5a5ad4b3024a5c70e4b607f00fdd2aba7453e",
+    "books/insula-pierduta/en/cover.svg": "0ca3b2a2f79f76e7e8084faa57f838d76af3d604c649c0a4cc5dcd24fe815f8f",
+    "books/insula-pierduta/en/full.html": "3b348e5a08dc6804d98a47642e7ed051557f2d7206742c7508a69bfbf77f3e63"
+  },
+  "provenance": {
+    "repository": "https://github.com/Axiologic/scriptaBooks-legacy",
+    "commit": "d1c269373c56f1363ce7fada4c65cc57aa305322",
+    "originalSha256": {
+      "en/book.pdf": "386ee72c0d4aaf5c6a09e1cbe49b401d65d64657eeb7fd79b0ee77894c060f2b",
+      "en/comprehensive-summary.html": "278ca9e80e7678d9dce2949bcdc5a5ad4b3024a5c70e4b607f00fdd2aba7453e",
+      "en/cover.svg": "0ca3b2a2f79f76e7e8084faa57f838d76af3d604c649c0a4cc5dcd24fe815f8f",
+      "en/full_content.html": "3b348e5a08dc6804d98a47642e7ed051557f2d7206742c7508a69bfbf77f3e63"
+    }
+  }
+}
