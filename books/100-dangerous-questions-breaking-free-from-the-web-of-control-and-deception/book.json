@@ -1197,7 +1197,8 @@
       "reviewedOn": "2026-10-09",
       "method": "editorial source-occurrence review of English ten-minute reader"
     },
-    "keywordSourceHash": "d40d44088ad9fb3e2d573a7d0ccc1db94e25c3d5612ef7d9679b95b9d528655b"
+    "keywordSourceHash": "d40d44088ad9fb3e2d573a7d0ccc1db94e25c3d5612ef7d9679b95b9d528655b",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

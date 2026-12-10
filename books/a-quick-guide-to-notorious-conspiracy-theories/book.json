@@ -1194,7 +1194,8 @@
         "targeted communities"
       ]
     },
-    "keywordSourceHash": "83eb932a058a58ffd6f9f20737796a974110d3a64a6ce2f667d8bf8631a561d7"
+    "keywordSourceHash": "83eb932a058a58ffd6f9f20737796a974110d3a64a6ce2f667d8bf8631a561d7",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

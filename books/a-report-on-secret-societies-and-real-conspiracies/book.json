@@ -1199,7 +1199,8 @@
       "status": "reviewed",
       "basis": "Four source chapters and English short reader on institutional misconduct, data misuse and secret societies."
     },
-    "keywordSourceHash": "d247edfaa68df45ea49b88f76946f1c9d9168eb0f48d200eadb48c198f22a3fb"
+    "keywordSourceHash": "d247edfaa68df45ea49b88f76946f1c9d9168eb0f48d200eadb48c198f22a3fb",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

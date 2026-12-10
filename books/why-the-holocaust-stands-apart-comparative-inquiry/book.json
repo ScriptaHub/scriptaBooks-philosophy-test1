@@ -249,7 +249,8 @@
         "shortContent": "en/short_content.html",
         "book": "en/book.html"
       }
-    }
+    },
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

@@ -259,7 +259,8 @@
     "currentEdition": "edition-1",
     "pendingEdition": null,
     "publicationLabel": {},
-    "contributions": []
+    "contributions": [],
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

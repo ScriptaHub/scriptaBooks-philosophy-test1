@@ -1192,7 +1192,8 @@
       "pl": "Rachunek afektywny",
       "pt": "Cálculo afetivo",
       "ro": "Calculul afectiv"
-    }
+    },
+    "license": "CC0-1.0"
   },
   "history": {
     "bookId": "bk-c24944bc03884c97",

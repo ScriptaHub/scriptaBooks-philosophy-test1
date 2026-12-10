@@ -87,7 +87,8 @@
         "shortContent": "en/short_content.html",
         "pdf": "en/book.pdf"
       }
-    }
+    },
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

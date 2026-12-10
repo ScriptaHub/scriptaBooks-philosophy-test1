@@ -97,7 +97,8 @@
         "fullContent": "ro/full_content.html",
         "shortContent": "ro/short_content.html"
       }
-    }
+    },
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

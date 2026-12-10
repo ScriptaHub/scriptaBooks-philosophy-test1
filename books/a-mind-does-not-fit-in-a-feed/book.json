@@ -1197,7 +1197,8 @@
       "pl": "Umysł nie mieści się w feedzie",
       "pt": "Uma mente não cabe em um feed",
       "ro": "O minte nu încape într-un feed"
-    }
+    },
+    "license": "CC0-1.0"
   },
   "history": {
     "bookId": "bk-4357933504204667",
