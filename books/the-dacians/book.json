@@ -239,25 +239,26 @@
       ]
     },
     "coverUrl": {
-      "en": "en/cover.svg"
+      "en": "editions/edition-2/en/cover.svg"
     },
     "thumbnailUrl": {
-      "en": "en/cover.svg"
+      "en": "editions/edition-2/en/cover.svg"
     },
     "editions": {
       "en": {
         "book": "en/book.html",
-        "cover": "en/cover.svg",
-        "thumbnail": "en/cover.svg",
+        "cover": "editions/edition-2/en/cover.svg",
+        "thumbnail": "editions/edition-2/en/cover.svg",
         "fullContent": "en/full_content.html",
-        "shortContent": "en/short_content.html"
+        "shortContent": "en/short_content.html",
+        "pdf": "editions/edition-2/en/book.pdf"
       }
     },
     "availableLanguages": [
       "English"
     ],
     "publicationStatus": "published",
-    "currentEdition": "edition-1",
+    "currentEdition": "edition-2",
     "pendingEdition": null,
     "publicationLabel": {},
     "contributions": [],
@@ -266,7 +267,7 @@
   "history": {
     "schemaVersion": 1,
     "bookId": "bk-46c5e4008e644e93822326b7a4c786fc",
-    "currentEdition": "edition-1",
+    "currentEdition": "edition-2",
     "editions": [
       {
         "id": "edition-1",
@@ -292,6 +293,37 @@
           "sha256": "2993e2e28546abc11f93727948427a94338d9236a93c6aee1183dab4bb96c3e1"
         },
         "contributors": []
+      },
+      {
+        "id": "edition-2",
+        "number": 2,
+        "label": {
+          "en": "Edition 2",
+          "fr": "Édition 2",
+          "de": "Ausgabe 2",
+          "es": "Edición 2",
+          "pt": "Edição 2",
+          "it": "Edizione 2",
+          "ro": "Ediția 2",
+          "pl": "Wydanie 2"
+        },
+        "publishedAt": "2026-12-11",
+        "changes": {
+          "en": "Cover-only revision. The approved request asked for a new cover in a black-and-white, high-contrast palette. The English reader is unchanged from edition 1; the cover and thumbnail were regenerated."
+        },
+        "readers": {
+          "en": {
+            "fullContent": "en/full_content.html",
+            "shortContent": "en/short_content.html"
+          }
+        },
+        "pdf": {
+          "en": "editions/edition-2/en/book.pdf"
+        },
+        "covers": {
+          "en": "editions/edition-2/en/cover.svg"
+        },
+        "contributors": []
       }
     ]
   },
@@ -300,14 +332,18 @@
     "en/cover.svg": "books/the-dacians/en/cover.svg",
     "en/full_content.html": "books/the-dacians/en/full.html",
     "en/short_content.html": "books/the-dacians/en/summary.html",
-    "relevantKeywords.txt": "books/the-dacians/relevantKeywords.txt"
+    "relevantKeywords.txt": "books/the-dacians/relevantKeywords.txt",
+    "editions/edition-2/en/cover.svg": "books/the-dacians/editions/edition-2/en/cover.svg",
+    "editions/edition-2/en/book.pdf": "books/the-dacians/editions/edition-2/en/book.pdf"
   },
   "resourceChecksums": {
     "books/the-dacians/en/book.css": "454dab45d950bc26b0db48c75cebbfc227f50a6d52938cac15cecfb79347ae50",
     "books/the-dacians/en/cover.svg": "cb4b9db2fd62cec005ebe40ab68f9a688c3a622aa797fa479a9e2673bee3bb9e",
     "books/the-dacians/en/full.html": "9b41a9e7a6ed662efac7fee5a2589a90638ab69547f507229e115b51749d2b27",
     "books/the-dacians/en/summary.html": "2833a38bb635cdab9c1f571fc672815ae4f713e28cf30c072320365b3231a1b9",
-    "books/the-dacians/relevantKeywords.txt": "f6a604958d5776721771d3a2da0886a3c4ac51a3eef9a36035a134d935cd524e"
+    "books/the-dacians/relevantKeywords.txt": "f6a604958d5776721771d3a2da0886a3c4ac51a3eef9a36035a134d935cd524e",
+    "books/the-dacians/editions/edition-2/en/cover.svg": "7803528a840100659b1e9606df6c7f36bac2cea4cb22425e88dd9b8319c0541d",
+    "books/the-dacians/editions/edition-2/en/book.pdf": "0e3adc06b8d0f10e46e9c4828ebeb96188de44d427463e8b7985a95c57d78421"
   },
   "provenance": {
     "repository": "https://github.com/Axiologic/scriptaBooks-legacy",

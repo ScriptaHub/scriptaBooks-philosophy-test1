@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800" role="img" aria-label="Cover of The Dacians: a stark black-and-white Carpathian ridge with a battlemented watchtower on a rocky spur, silhouetted against a large white disc, with the title set in high contrast.">
+  <title>The Dacians</title>
+  <desc>High-contrast black-and-white cover: a Carpathian ridge and a battlemented tower on a rocky spur in front of a white disc, over the title The Dacians.</desc>
+  <rect width="1200" height="1800" fill="#000000"/>
+  <circle cx="600" cy="690" r="360" fill="#ffffff"/>
+  <path d="M0 990 L120 905 L222 948 L334 822 L432 908 L522 838 L602 908 L692 858 L762 902 L844 850 L934 918 L1032 866 L1122 932 L1200 892 L1200 1120 L0 1120 Z" fill="#000000"/>
+  <path d="M614 902 L672 736 L848 736 L906 902 Z" fill="#000000"/>
+  <g fill="#000000">
+    <rect x="700" y="500" width="120" height="212"/>
+    <rect x="704" y="470" width="30" height="32"/>
+    <rect x="745" y="470" width="30" height="32"/>
+    <rect x="786" y="470" width="30" height="32"/>
+    <rect x="670" y="712" width="180" height="28"/>
+    <rect x="718" y="544" width="14" height="52" fill="#ffffff"/>
+    <rect x="753" y="544" width="14" height="52" fill="#ffffff"/>
+    <rect x="788" y="544" width="14" height="52" fill="#ffffff"/>
+  </g>
+  <rect x="86" y="200" width="1028" height="4" fill="#ffffff"/>
+  <g fill="#ffffff" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="156" text-anchor="middle" font-size="42" letter-spacing="14">HISTORY</text>
+    <text x="600" y="1215" text-anchor="middle" font-size="26" letter-spacing="4" fill="#d6d6d6">WRITTEN SOURCES · ARCHAEOLOGY · ANCIENT DNA</text>
+    <text x="600" y="1510" text-anchor="middle" font-size="54" letter-spacing="20">THE</text>
+    <text x="600" y="1690" text-anchor="middle" font-size="168" font-weight="700" letter-spacing="8">DACIANS</text>
+    <text x="600" y="1760" text-anchor="middle" font-size="30" letter-spacing="8" fill="#c9c9c9">CARPATHIANS · LOWER DANUBE</text>
+  </g>
+  <rect x="86" y="1392" width="1028" height="4" fill="#ffffff"/>
+</svg>
