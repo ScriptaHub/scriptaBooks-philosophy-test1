@@ -239,26 +239,26 @@
       ]
     },
     "coverUrl": {
-      "en": "editions/edition-2/en/cover.svg"
+      "en": "editions/edition-3/en/cover.svg"
     },
     "thumbnailUrl": {
-      "en": "editions/edition-2/en/cover.svg"
+      "en": "editions/edition-3/en/cover.svg"
     },
     "editions": {
       "en": {
         "book": "en/book.html",
-        "cover": "editions/edition-2/en/cover.svg",
-        "thumbnail": "editions/edition-2/en/cover.svg",
+        "cover": "editions/edition-3/en/cover.svg",
+        "thumbnail": "editions/edition-3/en/cover.svg",
         "fullContent": "en/full_content.html",
         "shortContent": "en/short_content.html",
-        "pdf": "editions/edition-2/en/book.pdf"
+        "pdf": "editions/edition-3/en/book.pdf"
       }
     },
     "availableLanguages": [
       "English"
     ],
     "publicationStatus": "published",
-    "currentEdition": "edition-2",
+    "currentEdition": "edition-3",
     "pendingEdition": null,
     "publicationLabel": {},
     "contributions": [],
@@ -267,7 +267,7 @@
   "history": {
     "schemaVersion": 1,
     "bookId": "bk-46c5e4008e644e93822326b7a4c786fc",
-    "currentEdition": "edition-2",
+    "currentEdition": "edition-3",
     "editions": [
       {
         "id": "edition-1",
@@ -324,6 +324,37 @@
           "en": "editions/edition-2/en/cover.svg"
         },
         "contributors": []
+      },
+      {
+        "id": "edition-3",
+        "number": 3,
+        "label": {
+          "en": "Edition 3",
+          "fr": "Édition 3",
+          "de": "Ausgabe 3",
+          "es": "Edición 3",
+          "pt": "Edição 3",
+          "it": "Edizione 3",
+          "ro": "Ediția 3",
+          "pl": "Wydanie 3"
+        },
+        "publishedAt": "2026-12-11",
+        "changes": {
+          "en": "Cover-only revision. The approved request asked for a new cover in a cool blue and teal palette. No passage corrections or general editorial changes were approved, so the English reader is unchanged from edition 2; the cover, thumbnail and PDF are new."
+        },
+        "readers": {
+          "en": {
+            "fullContent": "en/full_content.html",
+            "shortContent": "en/short_content.html"
+          }
+        },
+        "pdf": {
+          "en": "editions/edition-3/en/book.pdf"
+        },
+        "covers": {
+          "en": "editions/edition-3/en/cover.svg"
+        },
+        "contributors": []
       }
     ]
   },
@@ -334,7 +365,9 @@
     "en/short_content.html": "books/the-dacians/en/summary.html",
     "relevantKeywords.txt": "books/the-dacians/relevantKeywords.txt",
     "editions/edition-2/en/cover.svg": "books/the-dacians/editions/edition-2/en/cover.svg",
-    "editions/edition-2/en/book.pdf": "books/the-dacians/editions/edition-2/en/book.pdf"
+    "editions/edition-2/en/book.pdf": "books/the-dacians/editions/edition-2/en/book.pdf",
+    "editions/edition-3/en/cover.svg": "books/the-dacians/editions/edition-3/en/cover.svg",
+    "editions/edition-3/en/book.pdf": "books/the-dacians/editions/edition-3/en/book.pdf"
   },
   "resourceChecksums": {
     "books/the-dacians/en/book.css": "454dab45d950bc26b0db48c75cebbfc227f50a6d52938cac15cecfb79347ae50",
@@ -343,7 +376,9 @@
     "books/the-dacians/en/summary.html": "2833a38bb635cdab9c1f571fc672815ae4f713e28cf30c072320365b3231a1b9",
     "books/the-dacians/relevantKeywords.txt": "f6a604958d5776721771d3a2da0886a3c4ac51a3eef9a36035a134d935cd524e",
     "books/the-dacians/editions/edition-2/en/cover.svg": "7803528a840100659b1e9606df6c7f36bac2cea4cb22425e88dd9b8319c0541d",
-    "books/the-dacians/editions/edition-2/en/book.pdf": "0e3adc06b8d0f10e46e9c4828ebeb96188de44d427463e8b7985a95c57d78421"
+    "books/the-dacians/editions/edition-2/en/book.pdf": "0e3adc06b8d0f10e46e9c4828ebeb96188de44d427463e8b7985a95c57d78421",
+    "books/the-dacians/editions/edition-3/en/cover.svg": "8af670ce4c284c3f36c65d19a7b9161d9bbc2a4827ba9adb45d07dcb4454bf46",
+    "books/the-dacians/editions/edition-3/en/book.pdf": "5224008321294b617bb0b309878bb29d62621877af9689b0c34d9faba26c3277"
   },
   "provenance": {
     "repository": "https://github.com/Axiologic/scriptaBooks-legacy",

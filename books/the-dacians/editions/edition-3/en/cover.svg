@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1800" viewBox="0 0 1200 1800" role="img" aria-labelledby="coverTitle coverDesc">
+  <title id="coverTitle">The Dacians</title>
+  <desc id="coverDesc">Portrait book cover in cool blue and teal. Layered Carpathian ridges and a stylized Dacian hill fortress sit beneath a pale disc, with the title The Dacians in the lower field.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#061522"/>
+      <stop offset="0.46" stop-color="#082b3b"/>
+      <stop offset="0.72" stop-color="#0a3f4b"/>
+      <stop offset="1" stop-color="#051520"/>
+    </linearGradient>
+    <radialGradient id="disc" cx="0.38" cy="0.34" r="0.72">
+      <stop offset="0" stop-color="#d9f6f4" stop-opacity="0.92"/>
+      <stop offset="0.5" stop-color="#7fd2d4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2a8f98" stop-opacity="0.12"/>
+    </radialGradient>
+    <linearGradient id="ridgeFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d3443"/>
+      <stop offset="1" stop-color="#092230"/>
+    </linearGradient>
+    <linearGradient id="ridgeMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a2836"/>
+      <stop offset="1" stop-color="#071a26"/>
+    </linearGradient>
+    <linearGradient id="ridgeNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071923"/>
+      <stop offset="1" stop-color="#04101a"/>
+    </linearGradient>
+    <linearGradient id="fortress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08202c"/>
+      <stop offset="1" stop-color="#041019"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1800" fill="url(#sky)"/>
+
+  <g fill="none" stroke="#5fc4c8" stroke-width="1.4" opacity="0.16">
+    <path d="M-40 300C150 250 260 340 410 305S700 210 860 255 1090 340 1240 285"/>
+    <path d="M-40 360C160 310 270 400 420 365S710 270 870 315 1095 400 1240 345"/>
+    <path d="M-40 420C170 370 280 460 430 425S720 330 880 375 1100 460 1240 405"/>
+    <path d="M-40 480C180 430 290 520 440 485S730 390 890 435 1105 520 1240 465"/>
+    <path d="M-40 540C190 490 300 580 450 545S740 450 900 495 1110 580 1240 525"/>
+  </g>
+
+  <circle cx="842" cy="430" r="214" fill="url(#disc)" opacity="0.9"/>
+  <circle cx="842" cy="430" r="214" fill="none" stroke="#bfeeec" stroke-width="1.2" opacity="0.28"/>
+  <circle cx="842" cy="430" r="252" fill="none" stroke="#7fd2d4" stroke-width="0.8" opacity="0.16"/>
+
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="96" y="140" fill="#8fe0e1" font-size="32" letter-spacing="12">HISTORY</text>
+    <text x="96" y="205" fill="#6fb9be" font-size="21" letter-spacing="4">ANCIENT DACIA · ROME · ARCHAEOLOGY</text>
+  </g>
+  <path d="M96 250H320" stroke="#4fb4b8" stroke-width="2" opacity="0.7"/>
+
+  <path d="M0 1120L110 1042 205 1090 308 984 405 1064 520 972 632 1058 744 992 858 1068 972 1006 1088 1072 1200 1012V1800H0Z" fill="url(#ridgeFar)"/>
+  <path d="M0 1120L110 1042 205 1090 308 984 405 1064 520 972 632 1058 744 992 858 1068 972 1006 1088 1072 1200 1012" fill="none" stroke="#57b9be" stroke-width="1.6" opacity="0.35"/>
+
+  <path d="M0 1236L128 1158 244 1212 358 1110 470 1192 588 1104 704 1188 826 1128 950 1202 1072 1140 1200 1206V1800H0Z" fill="url(#ridgeMid)"/>
+  <path d="M0 1236L128 1158 244 1212 358 1110 470 1192 588 1104 704 1188 826 1128 950 1202 1072 1140 1200 1206" fill="none" stroke="#4ba9af" stroke-width="1.3" opacity="0.3"/>
+
+  <path d="M0 1342L142 1276 268 1328 402 1240 520 1316 646 1238 776 1322 900 1262 1034 1330 1156 1274 1200 1298V1800H0Z" fill="url(#ridgeNear)"/>
+  <path d="M0 1342L142 1276 268 1328 402 1240 520 1316 646 1238 776 1322 900 1262 1034 1330 1156 1274 1200 1298" fill="none" stroke="#3f969d" stroke-width="1.2" opacity="0.26"/>
+
+  <g filter="url(#glow)">
+    <g fill="url(#fortress)" stroke="#6ed0d3" stroke-width="2" opacity="0.92">
+      <path d="M432 1302V1238H474V1262H516V1238H556V1302Z"/>
+      <path d="M644 1302V1238H684V1262H726V1238H768V1302Z"/>
+      <path d="M506 1302V1168H534V1148H566V1168H594V1302Z"/>
+      <path d="M470 1180H530V1204H470Z"/>
+      <path d="M670 1180H730V1204H670Z"/>
+    </g>
+    <path d="M432 1302H768" stroke="#8fe0e1" stroke-width="2.4" opacity="0.75"/>
+    <path d="M546 1302V1266C546 1254 556 1246 566 1246S586 1254 586 1266V1302" fill="#031019" stroke="#6ed0d3" stroke-width="1.6"/>
+  </g>
+
+  <path d="M0 1408H1200" stroke="#2f7f86" stroke-width="1" opacity="0.35"/>
+  <path d="M96 1478H1104" stroke="#76ced1" stroke-width="1.4" opacity="0.5"/>
+
+  <g text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="1470" fill="#bfe9ea" font-size="54" letter-spacing="20">THE</text>
+    <text x="600" y="1628" fill="#f3fbfb" font-size="176" font-weight="700" letter-spacing="3">DACIANS</text>
+  </g>
+  <path d="M300 1672H900" stroke="#8fe0e1" stroke-width="1.6" opacity="0.55"/>
+  <g text-anchor="middle" font-family="Helvetica, Arial, sans-serif">
+    <text x="600" y="1728" fill="#8fd3d6" font-size="23" letter-spacing="5">EVIDENCE, POWER, AND THE LIMITS OF THE RECORD</text>
+  </g>
+</svg>
