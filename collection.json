@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "bookCount": 25,
+  "bookCount": 26,
   "books": [
     {
       "title": "100 Dangerous Questions: Breaking Free from the Web of Control and Deception",
@@ -97,6 +97,12 @@
       "id": "bk-ac87787566544b0b8e954e42da81b55f",
       "path": "books/insula-pierduta/book.json",
       "sha256": "9bda6d54d3d3c178ae1d155189ee0d7823e5119e1bdb7cd50bc183827ac14eef"
+    },
+    {
+      "title": "Istoria românilor: De la origini la România modernă",
+      "id": "bk-bd4b1d91a2d449f482feb4b8256d0dcb",
+      "path": "books/istoria-romanilor-de-la-origini-la-romania-moderna/book.json",
+      "sha256": "a99685da31abef137727a8b345ff3d87854e32a0b721b9ce44c4442cb9018001"
     },
     {
       "title": "Metacult",
