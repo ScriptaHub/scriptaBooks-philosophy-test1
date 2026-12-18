@@ -92,7 +92,13 @@
     "thumbnailUrl": {
       "ro": "assets/cover.svg"
     },
-    "currentEdition": "edition-1"
+    "currentEdition": "edition-1",
+    "animation": {
+      "language": "ro",
+      "edition": "edition-1",
+      "page": "Animation/index.html",
+      "shf": "Animation/7d141da799fc146c0fabcbfbfc2c6a772b8196a9aa1cd0c47201f081e39899cb.shf"
+    }
   },
   "history": {
     "schemaVersion": 1,
@@ -132,7 +138,8 @@
     "assets/cover.svg": "books/istoria-romanilor-de-la-origini-la-romania-moderna/assets/cover.svg",
     "ro/marketing-summary.html": "books/istoria-romanilor-de-la-origini-la-romania-moderna/ro/marketing-summary.html",
     "ro/short-description.html": "books/istoria-romanilor-de-la-origini-la-romania-moderna/ro/short-description.html",
-    "ro/keywords.txt": "books/istoria-romanilor-de-la-origini-la-romania-moderna/ro/keywords.txt"
+    "ro/keywords.txt": "books/istoria-romanilor-de-la-origini-la-romania-moderna/ro/keywords.txt",
+    "Animation/7d141da799fc146c0fabcbfbfc2c6a772b8196a9aa1cd0c47201f081e39899cb.shf": "books/istoria-romanilor-de-la-origini-la-romania-moderna/Animation/7d141da799fc146c0fabcbfbfc2c6a772b8196a9aa1cd0c47201f081e39899cb.shf"
   },
   "resourceChecksums": {
     "books/istoria-romanilor-de-la-origini-la-romania-moderna/ro/full_content.html": "74e677669799e041afa27a00682f7fbd9810c70b9c2f756f801a315f0200efcd",
@@ -141,6 +148,7 @@
     "books/istoria-romanilor-de-la-origini-la-romania-moderna/assets/cover.svg": "c1df5d6ada8a9a4852ff8c77b2829199745cf54c94b63a954cc16b08cc662c4d",
     "books/istoria-romanilor-de-la-origini-la-romania-moderna/ro/marketing-summary.html": "4f3f98ff2a7527e3290a7e9067b7a3e58865795dcee137a347815d91550dc87d",
     "books/istoria-romanilor-de-la-origini-la-romania-moderna/ro/short-description.html": "9ec33cea19a6dfe2ef0dd4703d4e02802ac21a14aafb9956167c88b13c603e04",
-    "books/istoria-romanilor-de-la-origini-la-romania-moderna/ro/keywords.txt": "fef02578135089f3e792e83476d4fe68228288b17d74eb05cd225afa04184e53"
+    "books/istoria-romanilor-de-la-origini-la-romania-moderna/ro/keywords.txt": "fef02578135089f3e792e83476d4fe68228288b17d74eb05cd225afa04184e53",
+    "books/istoria-romanilor-de-la-origini-la-romania-moderna/Animation/7d141da799fc146c0fabcbfbfc2c6a772b8196a9aa1cd0c47201f081e39899cb.shf": "7d141da799fc146c0fabcbfbfc2c6a772b8196a9aa1cd0c47201f081e39899cb"
   }
 }
